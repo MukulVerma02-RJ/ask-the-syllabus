@@ -16,12 +16,12 @@ Memory is Ollama's loaded models plus the Python process, sampled after each que
 ## Results (fill in)
 | Metric | Dense only | Hybrid |
 |---|---|---|
-| Accuracy | | |
-| Made up | | |
-| Avg time | | |
-| Peak memory | | |
+| Accuracy | 76% | 80% |
+| Made up | 20% | 20% |
+| Avg time | 5.6 s | 5.5 s |
+| Peak memory | 2.62 GB | 2.62 GB |
 
 ## Three worst failures and next fix
-1.
-2.
-3.
+1.Semester III vs V credits:** the model made up totals. Fix: extract tables properly and add credits in code.
+2.Environmental Science:** it gave the wrong credit value. Fix: keep each course's heading and credits in one chunk.
+3.Semester I courses:** it did not list the courses. Fix: split the document by semester headings.
