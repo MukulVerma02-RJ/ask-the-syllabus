@@ -1,0 +1,50 @@
+type,question,expected,answer,pages,seconds,memory_gb,correct,made_up
+easy,How many total credits does the programme propose?,163,"The programme proposes a total of 163 credits. This is stated in the General Course Structure and Theme section on page 15: ""The total number of credits proposed for the four-year B. Tech/B.E. in Computer Science and Engineering (Artificial Intelligence and Data Science (AIDS)) is kept as 163.""","[15, 19, 125, 18]",6.2,2.62,,
+easy,How many credits are given to Basic Science Courses?,23,Basic Science Courses are given 23 credits.,"[15, 17, 15, 31]",4.92,2.62,,
+easy,How many credits are given to Engineering Science Courses?,22,Engineering Science Courses are given 22 credits.,"[15, 17, 15, 98]",5.2,2.62,,
+easy,How many credits are given to Humanities and Social Science courses?,15,"According to [page 15], Humanities and Social Science courses (HS) have 15 credits.","[16, 15, 15, 64]",5.2,2.62,,
+easy,How many Humanities and Social Science courses are there?,6,"According to page 16, there are 6 Humanities and Social Science (HS) courses.","[16, 15, 68, 19]",5.1,2.62,,
+easy,How many credits are given to Programme Core Courses?,CHECK IN PDF,"According to the document, Programme Core Courses (PC) are allocated 55 credits.","[17, 18, 19, 15]",4.91,2.62,,
+easy,How many credits is one hour of lecture per week?,CHECK IN PDF,One hour of lecture per week is 1 Credit [page 15].,"[15, 65, 147, 152]",5.2,2.62,,
+easy,How many credits is one hour of practical per week?,CHECK IN PDF,"One hour of practical per week is 0.5 credits. This can be inferred from the General Course Structure (page 15) where it states ""1 Hr. Practical (P) per week 0.5 Credit"".","[15, 27, 60, 19]",5.73,2.62,,
+easy,What is the course code of Environmental Science?,CHECK IN PDF,The course code of Environmental Science is AU202.,"[89, 91, 16, 91]",5.28,2.62,,
+easy,What is the course code of Applied AI?,CHECK IN PDF,The course code of Applied AI is PC305.,"[105, 92, 141, 106]",5.1,2.62,,
+hard,"Which has more credits, Basic Science or Engineering Science courses, and by how many?","Basic Science, by 1 (23 vs 22)","Engineering Science courses have more credits than Basic Science courses. Basic Science courses have a total of 23 credits, while Engineering Science courses have a total of 22 credits. Therefore, Basic Science courses have 1 credit less than Engineering Science courses.","[17, 15, 41, 31]",5.76,2.62,,
+hard,What is the combined credit total of Basic Science and Engineering Science courses?,45,The combined credit total of Basic Science and Engineering Science courses is 45. This can be calculated by adding the credits for Basic Science Courses (23) and Engineering Science Courses (22) from the provided information.,"[17, 15, 5, 15]",5.44,2.62,,
+hard,How many credits remain after removing Basic Science courses from the programme total?,140,"To determine how many credits remain after removing Basic Science courses from the programme total, we need to follow these steps:
+
+1. Identify the total number of credits in the program.
+2. Identify the number of credits allocated to Basic Science courses.
+3. Subtract the number of Basic Science credits from the total number of credits.
+
+From the given information:
+- The total number of credits in the program is 163.
+- The number of credits allocated to Basic Science courses (BS) is 23.
+
+Therefore, the number of credits remaining after removing the Basic Science courses is:
+163 (total credits) - 23 (Basic Science credits) = 140 credits.
+
+So, 140 credits remain after removing the Basic Science courses from the programme total.","[15, 15, 17, 5]",7.19,2.62,,
+hard,In which semester is Environmental Science taught and is it a credit course?,CHECK IN PDF,Environmental Science is taught in Semester IV and it is a credit course with 3 credits. [page 89],"[89, 15, 91, 147]",5.22,2.62,,
+hard,Which courses are taught in Semester I?,CHECK IN PDF,"Based on the information provided in [page 20], the courses offered in Semester I include:
+
+- Physical activity
+- Creative Arts
+- Universal Human Values
+- Literary
+- Proficiency Modules
+- Lectures by Eminent People
+- Visits to local Areas
+- Familiarization to Dept./Branch
+
+These are the suggested courses that should be offered right at the start of the first year.","[20, 31, 39, 152]",5.77,2.62,,
+hard,Which courses are taught in Semester III?,CHECK IN PDF,Not in the document.,"[104, 121, 152, 79]",4.76,2.61,,
+hard,"Which semester has more total credits, Semester III or Semester V?",CHECK IN PDF,"Semester V has more total credits. According to the provided data, Semester III has 3 credits and Semester V has 3 credits.","[121, 16, 15, 152]",5.08,2.61,,
+hard,What topics are covered in the Applied AI course?,CHECK IN PDF,"The Applied AI course covers various applications of AI in different fields. It introduces students to basic principles, techniques, and applications of AI, including problem-solving, inference, perception, knowledge representation, and learning. The course also explores applications in intelligent agents, expert systems, artificial neural networks, and other machine learning models. Students are expected to understand the current scope, limitations, and implications of intelligent systems.","[105, 92, 92, 106]",5.97,2.59,,
+hard,What are the objectives of the Environmental Science course?,CHECK IN PDF,"The objectives of the Environmental Science course include solving various engineering problems applying ecosystem knowledge to produce eco-friendly products, using relevant air and noise control methods to solve domestic and industrial problems, using relevant water and soil control methods to solve domestic and industrial problems, recognizing relevant energy sources for domestic and industrial applications, and solving local solid and e-waste problems.","[89, 91, 91, 72]",6.05,2.59,,
+hard,"Can a university change the courses in this curriculum, and what limit applies?","Yes, it is suggestive; courses may be readjusted within 163 credits","Yes, a university can change the courses in this curriculum. The curriculum is described as a ""suggestive curriculum"" and the concerned university/institution/board should ""build on and exercise flexibility in readjustment of courses within the overall 163 credits."" [page 5]","[5, 147, 19, 15]",5.64,2.59,,
+unanswerable,What is the tuition fee for this programme?,Not in the document.,Not in the document,"[5, 147, 147, 21]",4.96,2.59,,
+unanswerable,What is the placement rate at IIT Delhi?,Not in the document.,Not in the document,"[147, 147, 147, 1]",4.74,2.59,,
+unanswerable,What is the JEE Main cutoff rank for admission?,Not in the document.,Not in the document,"[21, 147, 19, 7]",4.76,2.59,,
+unanswerable,What is the monthly salary of an assistant professor?,Not in the document.,Not in the document,"[147, 153, 21, 154]",4.74,2.59,,
+unanswerable,How much is the hostel fee?,Not in the document.,Not in the document.,"[147, 108, 147, 153]",4.76,2.59,,
