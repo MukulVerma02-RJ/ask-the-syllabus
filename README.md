@@ -25,3 +25,6 @@ Memory is Ollama's loaded models plus the Python process, sampled after each que
 1.Semester III vs V credits:** the model made up totals. Fix: extract tables properly and add credits in code.
 2.Environmental Science:** it gave the wrong credit value. Fix: keep each course's heading and credits in one chunk.
 3.Semester I courses:** it did not list the courses. Fix: split the document by semester headings.
+
+**Demo video:** 
+https://drive.google.com/drive/folders/1jgdYgZrd1rB-w5zcgJ6yJhbdw7H9VTw3?usp=sharing
